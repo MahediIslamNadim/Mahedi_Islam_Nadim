@@ -1,63 +1,38 @@
-# Mahedi_Islam_Nadim
-# 👋 Hi, I'm Mahedi Islam Nadim | CST Student & Cybersecurity Enthusiast
+# Mahedi Islam Nadim
 
-🎓 First semester CST student from Sylhet, Bangladesh  
-🛡️ Passionate about cybersecurity, ethical hacking, and AI-powered development  
-🔍 I build tools that help automate reconnaissance, vulnerability scanning, and digital defense
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
----
+> **Active GitHub Profile:** Visit **[github.com/MahediIslamNadim](https://github.com/MahediIslamNadim)** for the latest overview, active projects, and updates.
 
-## 🧠 Focus Areas
+CST Student, Cybersecurity & Autonomous AI Systems Builder, and Embedded/Drone Engineer from Sylhet, Bangladesh. I build practical tools across automated reconnaissance, defensive/red-team cybersecurity AI, embedded flight controllers, and open-source STEM education.
 
-- 🔐 Ethical Hacking & Penetration Testing  
-  Learning how to ethically identify and exploit vulnerabilities to strengthen systems
+## Focus Areas
 
-- 🕵️‍♂️ Reconnaissance & OSINT  
-  Building tools to gather intelligence from public sources for security analysis
+- **Cybersecurity & Red/Blue Team Automation** — Reconnaissance, vulnerability scanning, CVE enumeration, and autonomous AI security auditing
+- **Embedded Systems & Drones** — ESP32/ESP8266 flight controller firmware, MPU6050 sensor fusion, and MAVLink ground station tooling
+- **Applied AI & Agentic Systems** — Multi-agent workflows, LLM routing, and personal AI operating system architecture
+- **Open-Source Education** — Structured Bengali-first STEM and engineering learning resources from zero to advanced
 
-- 🧪 CTF & Cyber Labs  
-  Practicing real-world attack-defense scenarios through Capture The Flag challenges
+## Featured Projects
 
-- 🤖 AI in Cybersecurity  
-  Using AI tools to accelerate scanning, automate tasks, and enhance threat detection
+- **[`cyber-audit-agent`](https://github.com/MahediIslamNadim/cyber-audit-agent)** — Autonomous defensive cybersecurity & red-teaming AI audit platform with FastAPI web dashboard
+- **[`Part-00-Master-Index`](https://github.com/MahediIslamNadim/Part-00-Master-Index)** — Master index for the 20-repository Zero-to-PhD+ Polymath Curriculum (`Part-00`–`Part-19`)
+- **[`recontools`](https://github.com/MahediIslamNadim/recontools)** — Reconnaissance toolkit for ethical hackers, bug bounty hunters, and cybersecurity learners
+- **[`esp32`](https://github.com/MahediIslamNadim/esp32)** & **[`ground-station-gui`](https://github.com/MahediIslamNadim/ground-station-gui)** — PlatformIO ESP32 flight controller firmware and Python MAVLink ground station GUI
+- **[`AI-Research-Tool`](https://github.com/MahediIslamNadim/AI-Research-Tool)** — Multi-step agentic search and verification tool built in TypeScript
+- **[`PAIOS`](https://github.com/MahediIslamNadim/PAIOS)** — Personal AI Operating System specifications and architecture
+- **[`Python_study_note`](https://github.com/MahediIslamNadim/Python_study_note)** & **[`cst-daily-homework`](https://github.com/MahediIslamNadim/cst-daily-homework)** — CST diploma Python study notes and daily practice exercises
 
----
+## Connect
 
-## 🚀 Featured Projects
-
-- 🔍 [ReconTools](https://github.com/mahediislamnadim/recontools)  
-  AI-assisted recon toolkit for ethical hackers and cybersecurity learners  
-  → Includes port scanner, subdomain finder, directory brute-forcer, IP/ASN lookup
-
-- 🧠 [CyberStudy Notes](#) *(coming soon)*  
-  My personal notes from CST coursework, ByteCapsuleIT, and cybersecurity labs
-
-- ⚙️ [Mini Exploit Scripts](#) *(coming soon)*  
-  Python scripts for basic vulnerability testing, automation, and learning
-
----
-
-## 🛠️ Skills & Tools
-
-- ✅ Strategic time management & actionable planning  
-- 🧠 AI-assisted coding for recon and automation  
-- 🛡️ Basic vulnerability scanning & reporting  
-- 🌐 DNS, ports, directories, and IP intelligence  
-- 📦 Python scripting for cybersecurity workflows
-
-## 🎯 Goals
-
-- 🔹 Short-term: Build practical cybersecurity tools to support CST learning and personal growth  
-- 🔹 Long-term: Become a skilled cybersecurity analyst blending AI, automation, and ethical hacking
-
----
-
-## 📫 Connect with Me
-
-- 🌍 Location: Sylhet, Bangladesh 
-- 💬 Email: hnnadim50@gmail.com
-- 📲 Telegram: https://t.me/MahediIs
----
+- **Location:** Sylhet, Bangladesh
+- **Email:** hnnadim50@gmail.com
+- **Telegram:** [t.me/MahediIs](https://t.me/MahediIs)
+- **GitHub:** [github.com/MahediIslamNadim](https://github.com/MahediIslamNadim)
 
 > “Cybersecurity isn’t just a skill—it’s a responsibility.”  
 > — Mahedi Islam Nadim
+
+## License
+
+MIT License — see [`LICENSE`](LICENSE).
