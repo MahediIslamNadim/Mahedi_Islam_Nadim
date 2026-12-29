@@ -4,7 +4,7 @@
 
 > **Active GitHub Profile:** Visit **[github.com/MahediIslamNadim](https://github.com/MahediIslamNadim)** for the latest overview, active projects, and updates.
 
-CST Student, Cybersecurity & Autonomous AI Systems Builder, and Embedded/Drone Engineer from Sylhet, Bangladesh. I build practical tools across automated reconnaissance, defensive/red-team cybersecurity AI, embedded flight controllers, and open-source STEM education.
+CST Student, Cybersecurity & Autonomous AI Systems Builder, and Embedded/Drone Engineer from Sylhet, Bangladesh. This repository also includes a zero-dependency static portfolio site (`index.html` + `styles.css`) ready for **GitHub Pages**.
 
 ## Focus Areas
 
@@ -21,7 +21,19 @@ CST Student, Cybersecurity & Autonomous AI Systems Builder, and Embedded/Drone E
 - **[`esp32`](https://github.com/MahediIslamNadim/esp32)** & **[`ground-station-gui`](https://github.com/MahediIslamNadim/ground-station-gui)** — PlatformIO ESP32 flight controller firmware and Python MAVLink ground station GUI
 - **[`AI-Research-Tool`](https://github.com/MahediIslamNadim/AI-Research-Tool)** — Multi-step agentic search and verification tool built in TypeScript
 - **[`PAIOS`](https://github.com/MahediIslamNadim/PAIOS)** — Personal AI Operating System specifications and architecture
+- **[`Drone-Programmer-Roadmap-2026`](https://github.com/MahediIslamNadim/Drone-Programmer-Roadmap-2026)** — 2026 Autonomous UAV & Robotics roadmap and Bangladesh drone research
 - **[`Python_study_note`](https://github.com/MahediIslamNadim/Python_study_note)** & **[`cst-daily-homework`](https://github.com/MahediIslamNadim/cst-daily-homework)** — CST diploma Python study notes and daily practice exercises
+
+## Local Preview & GitHub Pages
+
+Preview the static portfolio page locally:
+
+```bash
+python3 -m http.server 8000
+# Open http://localhost:8000
+```
+
+To publish on GitHub Pages: go to **Settings → Pages → Build and deployment → Source: Deploy from a branch (`main` / `/root`)**.
 
 ## Connect
 
